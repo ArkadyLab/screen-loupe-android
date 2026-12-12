@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screen Loupe</string>
+    <string name="start_magnifier">Start floating magnifier</string>
+    <string name="stop_magnifier">Stop magnifier</string>
+    <string name="grant_overlay">Allow display over other apps</string>
+    <string name="overlay_needed">Screen Loupe needs permission to draw over other apps to show the floating magnifier window.</string>
+    <string name="capture_consent">When you tap start, Android will ask you to confirm screen recording. Nothing is saved or sent anywhere: the captured pixels stay in memory and are only shown in the magnifier window.</string>
+    <string name="magnifier_running">The floating magnifier is running. Use the handle to drag it, pinch or use the buttons to zoom, and tap the freeze button to hold a frame.</string>
+    <string name="notification_title">Screen Loupe magnifier running</string>
+    <string name="notification_text">Tap to open Screen Loupe. Stop from the app window.</string>
+    <string name="zoom_in">Zoom in</string>
+    <string name="zoom_out">Zoom out</string>
+    <string name="freeze">Freeze frame</string>
+    <string name="unfreeze">Resume live view</string>
+    <string name="close">Close magnifier</string>
+    <string name="channel_name">Magnifier</string>
+    <string name="overlay_missing">Grant the over-other-apps permission first, then start the magnifier again.</string>
+</resources>
