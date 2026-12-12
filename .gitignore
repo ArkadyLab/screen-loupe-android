@@ -1,0 +1,14 @@
+# Built artifacts
+build/
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+captures/
+
+# Kotlin
+.kotlin/
